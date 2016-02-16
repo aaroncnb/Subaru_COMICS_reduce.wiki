@@ -18,3 +18,8 @@ What I am not doing:
      *Developing a pipeline
      *Making an example script that can be blindly applied to any COMICS data set
      *Writing new utilities to replace the currently available toolkit
+
+What needs to be done, for the sake of COMICS's impact on society:
+
+     *Developing a proper pipeline
+     *Fully translating the documentation, and the comments in the 'rbin' source-code:
